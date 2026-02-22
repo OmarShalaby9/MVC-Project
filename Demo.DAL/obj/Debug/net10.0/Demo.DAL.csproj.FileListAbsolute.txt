@@ -1,0 +1,14 @@
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/bin/Debug/net10.0/Demo.DAL.deps.json
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/bin/Debug/net10.0/Demo.DAL.dll
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/bin/Debug/net10.0/Demo.DAL.pdb
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/Demo.DAL.csproj.AssemblyReference.cache
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/Demo.DAL.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/Demo.DAL.AssemblyInfoInputs.cache
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/Demo.DAL.AssemblyInfo.cs
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/Demo.DAL.csproj.CoreCompileInputs.cache
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/Demo.DAL.dll
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/refint/Demo.DAL.dll
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/Demo.DAL.pdb
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/ref/Demo.DAL.dll
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/bin/Debug/net10.0/Demo.DAL.runtimeconfig.json
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.DAL/obj/Debug/net10.0/Demo.DAL.genruntimeconfig.cache

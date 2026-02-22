@@ -1,0 +1,15 @@
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/bin/Debug/net10.0/Demo.Bll.deps.json
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/bin/Debug/net10.0/Demo.Bll.dll
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/bin/Debug/net10.0/Demo.Bll.pdb
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/bin/Debug/net10.0/Demo.DAL.dll
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/bin/Debug/net10.0/Demo.DAL.pdb
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/Demo.Bll.csproj.AssemblyReference.cache
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/Demo.Bll.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/Demo.Bll.AssemblyInfoInputs.cache
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/Demo.Bll.AssemblyInfo.cs
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/Demo.Bll.csproj.CoreCompileInputs.cache
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/Demo.Bll.csproj.Up2Date
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/Demo.Bll.dll
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/refint/Demo.Bll.dll
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/Demo.Bll.pdb
+/Users/oshalaby230gmail.com/Desktop/MVC/Demo.Presentation/Demo.Bll/obj/Debug/net10.0/ref/Demo.Bll.dll
